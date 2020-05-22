@@ -1,1 +1,1 @@
-S
+#### [카드덱 상품 데이터 조회](https://github.com/boogle-lab/ssho-api-document/wiki/%EC%B9%B4%EB%93%9C%EB%8D%B1-%EC%83%81%ED%92%88-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A1%B0%ED%9A%8C)
