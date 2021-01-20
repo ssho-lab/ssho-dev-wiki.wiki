@@ -1,1 +1,1 @@
-#### [카드덱 상품 조회(랜덤 태그)](https://github.com/boogle-lab/ssho-api-document/wiki/%EC%B9%B4%EB%93%9C%EB%8D%B1-%EC%83%81%ED%92%88-%EC%A1%B0%ED%9A%8C(%EB%9E%9C%EB%8D%A4-%ED%83%9C%EA%B7%B8))
+#### [회원 카드셋 저장(랜덤 태그)](https://github.com/ssho-lab/ssho-dev-wiki/wiki/%ED%9A%8C%EC%9B%90-%EC%B9%B4%EB%93%9C%EC%85%8B-%EC%A0%80%EC%9E%A5))
