@@ -1,1 +1,1 @@
-#### [회원 카드셋 저장](https://github.com/ssho-lab/ssho-dev-wiki/wiki/%ED%9A%8C%EC%9B%90-%EC%B9%B4%EB%93%9C%EC%85%8B-%EC%A0%80%EC%9E%A5))
+#### [회원 카드셋 저장](https://github.com/ssho-lab/ssho-dev-wiki/wiki/%ED%9A%8C%EC%9B%90-%EC%B9%B4%EB%93%9C%EC%85%8B-%EC%A0%80%EC%9E%A5)
